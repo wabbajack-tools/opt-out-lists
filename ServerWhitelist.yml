@@ -2773,3 +2773,6 @@ AllowedPrefixes:
 
     # Reign of the Septims (Oblivion) - https://www.nexusmods.com/oblivion/mods/54970
     - https://sharemods.com/slhild07l5a7/Guard_Armor_Retexture_1.0.7z.html # Townguards armor retexture
+    
+    # Elder Souls Classic - https://github.com/jdsmith2816/eldersouls
+    - https://www.playground.ru/elder_scrolls_5_skyrim/file/skyrim_oruzhie_iz_dark_souls_3-1050878 # Dark Souls 3 Weapon Pack 1.1.5 (manual download)
