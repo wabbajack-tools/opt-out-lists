@@ -673,6 +673,9 @@ GoogleIDs:
     - 1NIPQtfOgs7aMcNxHDPf2fXbbF2qhrihs # Mutilation [GRIM - Feral Ghoul Replacer].rar
     - 1hP2Jhks4UsWLxVv6gixEJz2Osf843_VB # [KB-47] Clickers 2.1.7z
     - 1wywhfqPgfezn3XnyGIpxbvjvv1UYemFT # [KB-47] EFT Zombies BETA 0.6.7z
+
+    # Kimutkirby
+    - 1RgsdM484BjogZbHeL2-RQUylCrUFaukI # [LRO] KMM Hair Pack v4
     
 AllowedPrefixes:
     - https://build.wabbajack.org/authored_files/direct_link # Direct Links, mostly for testing
@@ -2762,13 +2765,12 @@ AllowedPrefixes:
     - https://www.mediafire.com/file/2kkmficpuodqyis/Triggermen+Expansion.rar/file # Triggermen Expansion.rar
 
     # Kimutkirby
-    - https://www.patreon.com/file?h=170153644&m=749335905    # Redguarddiaspor Resources
-    - https://www.patreon.com/file?h=170154091&m=749337840    # Men of Skyrim Refined by RedguardDiaspora
-    - https://www.patreon.com/file?h=170153995&m=749337316    # True Sons of Skyrim Refined by RedguardDiaspora
-    - https://www.patreon.com/file?h=95410094&m=259763243     # MCO Attack MCO Maxsu Edition v1.10 by YRM708966080
-    - https://www.patreon.com/file?h=95410094&m=259755129     # MCO Sprint Attack Fix
-    - 1RgsdM484BjogZbHeL2-RQUylCrUFaukI 			          # [LRO] KMM Hair Pack v4
-    - https://www.patreon.com/file?h=179354378&m=811690480    # [LRO] KMM Hair Pack UBE patch
+    - https://www.patreon.com/file?h=170153644&m=749335905 # Redguarddiaspor Resources
+    - https://www.patreon.com/file?h=170154091&m=749337840 # Men of Skyrim Refined by RedguardDiaspora
+    - https://www.patreon.com/file?h=170153995&m=749337316 # True Sons of Skyrim Refined by RedguardDiaspora
+    - https://www.patreon.com/file?h=95410094&m=259763243 # MCO Attack MCO Maxsu Edition v1.10 by YRM708966080
+    - https://www.patreon.com/file?h=95410094&m=259755129 # MCO Sprint Attack Fix
+    - https://www.patreon.com/file?h=179354378&m=811690480 # [LRO] KMM Hair Pack UBE patch
     
     # Nymphs Savage World Modlist
     - https://www.patreon.com/file?h=168258762&m=753490770 # RaceMenu Anniversary Edition v0-5-0-0-b6 Release
